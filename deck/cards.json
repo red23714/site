@@ -1,0 +1,13 @@
+{
+  "targets": "./deck/targets-c053af6ddae21167.mind",
+  "cards": [
+    {
+      "type": "car",
+      "size": 0.88
+    },
+    {
+      "type": "heart",
+      "size": 0.73
+    }
+  ]
+}
