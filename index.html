@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0b1c">
+  <title>Cardora — оживи карту</title>
+  <link rel="icon" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+  <div id="viewer" hidden aria-hidden="true">
+    <video id="feed" autoplay playsinline muted></video>
+    <div id="guide"></div>
+  </div>
+  <header>
+    <div class="brand"><img src="./assets/mark.svg" alt="" width="40" height="40">Cardora</div>
+    <div class="status" role="status"><i></i><span id="state">Камера выключена</span></div>
+  </header>
+  <main>
+    <div id="intro">
+      <div class="art"><img src="./assets/ghost.webp" fetchpriority="high" alt=""></div>
+      <h1>Оживи карту</h1>
+      <p>Наведи камеру на карту, чтобы увидеть магию</p>
+    </div>
+    <div id="actions">
+      <div id="message" role="alert" hidden></div>
+      <button id="toggle" type="button" aria-controls="viewer">
+        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path class="on" d="M9.8 4h4.4q.8 0 1.2.7L16.8 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3.2l1.4-2.3Q9 4 9.8 4Z"/>
+          <circle class="on" cx="12" cy="13" r="3.6"/>
+          <path class="off" d="M2 2l20 20M9 4h5.2a1.5 1.5 0 0 1 1.2.7L17 7h3a2 2 0 0 1 2 2v8M6.5 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h13.5M9 10.5a3.7 3.7 0 0 0 5 5.2"/>
+        </svg>
+        <span>Включить камеру</span>
+      </button>
+    </div>
+  </main>
+  <footer>
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></svg>
+    Видео с камеры остаётся на устройстве
+  </footer>
+</body>
+</html>
